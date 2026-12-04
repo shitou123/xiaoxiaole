@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "app": "Mr石·消消乐单词训练",
+  "updated": "2026-12-03",
+  "hint": "把本文件放到小型服务器，与 HTML 同目录；enabled=true 表示开放权限，false 表示禁止权限",
+  "users": [
+    { "username": "杨欣诺", "enabled": true },
+    { "username": "魏梓萌", "enabled": true },
+    { "username": "teacher", "enabled": true },
+    { "username": "牧怡丰", "enabled": true },
+    { "username": "施一诺", "enabled": true },
+    { "username": "韩宇鹏", "enabled": true }
+
+  ]
+}
